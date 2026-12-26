@@ -1,5 +1,5 @@
 // 网站内容配置文件
-// 自动生成于: 2026-01-26 15:15:45
+// 自动生成于: 2026-12-26 18:47:01
 // 使用 python website_manager.py generate 重新生成此文件
 
 const siteConfig = {
@@ -65,6 +65,11 @@ const siteConfig = {
     },
     "publications": [
         {
+            "file": "data/publications/2027-roadmap-large-robot.md",
+            "year": "2027",
+            "venue": "ROADMAP"
+        },
+        {
             "file": "data/publications/2025-development-plan.md",
             "year": "2025",
             "venue": "DEVELOPMENT"
@@ -72,9 +77,14 @@ const siteConfig = {
     ],
     "events": [
         {
+            "file": "data/events/2026-12-road-to-robocup-2027.md",
+            "date": "Dec 2026",
+            "highlight": true
+        },
+        {
             "file": "data/events/2026-06-robocup-2026-incheon.md",
             "date": "Jun 2026",
-            "highlight": true
+            "highlight": false
         }
     ],
     "gallery": {
