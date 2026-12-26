@@ -1,5 +1,5 @@
 // 网站内容配置文件
-// 自动生成于: 2026-12-26 19:14:24
+// 自动生成于: 2026-12-26 19:55:37
 // 使用 python website_manager.py generate 重新生成此文件
 
 const siteConfig = {
@@ -102,6 +102,10 @@ const siteConfig = {
                 "caption": "2026 07 003"
             },
             {
+                "src": "data/gallery/2026-07-004.jpg",
+                "caption": "2026 07 004"
+            },
+            {
                 "src": "data/gallery/2026-1-21-001.jpg",
                 "caption": "2026 1 21 001"
             },
@@ -116,10 +120,6 @@ const siteConfig = {
             {
                 "src": "data/gallery/2026-1-21-004.jpg",
                 "caption": "2026 1 21 004"
-            },
-            {
-                "src": "data/gallery/4761FBA88136106B74FBACF91F430E88.jpg",
-                "caption": "4761Fba88136106B74Fbacf91F430E88"
             }
         ],
         "autoScan": false,
